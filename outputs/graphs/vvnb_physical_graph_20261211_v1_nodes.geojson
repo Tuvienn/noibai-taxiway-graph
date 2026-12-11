@@ -1,0 +1,4444 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "osm_node_436334239",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7941374,
+          21.2270559
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334239",
+        "osm_node_id": 436334239,
+        "x_m": 582410.2544473615,
+        "y_m": 2347483.663058503,
+        "source_ref": "osm:node/436334239",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334254",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7931411,
+          21.2250864
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334254",
+        "osm_node_id": 436334254,
+        "x_m": 582307.9528069915,
+        "y_m": 2347265.1531953663,
+        "source_ref": "osm:node/436334254",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334255",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7919746,
+          21.2230602
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334255",
+        "osm_node_id": 436334255,
+        "x_m": 582188.0162296194,
+        "y_m": 2347040.2799567915,
+        "source_ref": "osm:node/436334255",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334257",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7914555,
+          21.2214921
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334257",
+        "osm_node_id": 436334257,
+        "x_m": 582135.011445522,
+        "y_m": 2346866.4476863295,
+        "source_ref": "osm:node/436334257",
+        "node_type": "junction",
+        "degree": 5,
+        "incident_way_count": 5,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334259",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8177895,
+          21.2138959
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334259",
+        "osm_node_id": 436334259,
+        "x_m": 584872.3585365043,
+        "y_m": 2346039.563854623,
+        "source_ref": "osm:node/436334259",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334270",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8200199,
+          21.2140917
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334270",
+        "osm_node_id": 436334270,
+        "x_m": 585103.734838523,
+        "y_m": 2346062.4330641595,
+        "source_ref": "osm:node/436334270",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334276",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8214193,
+          21.2152176
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334276",
+        "osm_node_id": 436334276,
+        "x_m": 585248.3289425455,
+        "y_m": 2346187.8050494366,
+        "source_ref": "osm:node/436334276",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334286",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8209926,
+          21.2170585
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334286",
+        "osm_node_id": 436334286,
+        "x_m": 585202.9863591575,
+        "y_m": 2346391.3335224204,
+        "source_ref": "osm:node/436334286",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334297",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8188344,
+          21.2176666
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334297",
+        "osm_node_id": 436334297,
+        "x_m": 584978.6478868463,
+        "y_m": 2346457.480346672,
+        "source_ref": "osm:node/436334297",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334299",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7976611,
+          21.2260464
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334299",
+        "osm_node_id": 436334299,
+        "x_m": 582776.5011542221,
+        "y_m": 2347373.7672110153,
+        "source_ref": "osm:node/436334299",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334301",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7967677,
+          21.2240429
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334301",
+        "osm_node_id": 436334301,
+        "x_m": 582684.9014960114,
+        "y_m": 2347151.5454704575,
+        "source_ref": "osm:node/436334301",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334305",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8054529,
+          21.2215419
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334305",
+        "osm_node_id": 436334305,
+        "x_m": 583587.6644297972,
+        "y_m": 2346879.2880483903,
+        "source_ref": "osm:node/436334305",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334306",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8131404,
+          21.2193077
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334306",
+        "osm_node_id": 436334306,
+        "x_m": 584386.7618214485,
+        "y_m": 2346636.0775345434,
+        "source_ref": "osm:node/436334306",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334308",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8141632,
+          21.2212684
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334308",
+        "osm_node_id": 436334308,
+        "x_m": 584491.7958497412,
+        "y_m": 2346853.64112626,
+        "source_ref": "osm:node/436334308",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334310",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8158,
+          21.2161759
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334310",
+        "osm_node_id": 436334310,
+        "x_m": 584664.5722239008,
+        "y_m": 2346290.8578872643,
+        "source_ref": "osm:node/436334310",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334311",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8156948,
+          21.2144808
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334311",
+        "osm_node_id": 436334311,
+        "x_m": 584654.6205662681,
+        "y_m": 2346103.1813744605,
+        "source_ref": "osm:node/436334311",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334313",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8159251,
+          21.2184981
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334313",
+        "osm_node_id": 436334313,
+        "x_m": 584676.2311211743,
+        "y_m": 2346547.9549868624,
+        "source_ref": "osm:node/436334313",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334315",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7863587,
+          21.2229658
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334315",
+        "osm_node_id": 436334315,
+        "x_m": 581605.2447932331,
+        "y_m": 2347026.925286261,
+        "source_ref": "osm:node/436334315",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334316",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78694,
+          21.2245149
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334316",
+        "osm_node_id": 436334316,
+        "x_m": 581664.7200913104,
+        "y_m": 2347198.6848204858,
+        "source_ref": "osm:node/436334316",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334318",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7999062,
+          21.2194633
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334318",
+        "osm_node_id": 436334318,
+        "x_m": 583013.1781008883,
+        "y_m": 2346646.3017097027,
+        "source_ref": "osm:node/436334318",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334319",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7997453,
+          21.2208191
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334319",
+        "osm_node_id": 436334319,
+        "x_m": 582995.721104263,
+        "y_m": 2346796.282190303,
+        "source_ref": "osm:node/436334319",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334321",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7996303,
+          21.2186161
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334321",
+        "osm_node_id": 436334321,
+        "x_m": 582985.0178823932,
+        "y_m": 2346552.3858837616,
+        "source_ref": "osm:node/436334321",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334323",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7998062,
+          21.2181472
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334323",
+        "osm_node_id": 436334323,
+        "x_m": 583003.5357535144,
+        "y_m": 2346500.5785701983,
+        "source_ref": "osm:node/436334323",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334324",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8125523,
+          21.2144713
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334324",
+        "osm_node_id": 436334324,
+        "x_m": 584328.4740419312,
+        "y_m": 2346100.452781534,
+        "source_ref": "osm:node/436334324",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334326",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8123184,
+          21.2124321
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334326",
+        "osm_node_id": 436334326,
+        "x_m": 584305.3561450861,
+        "y_m": 2345874.6218231097,
+        "source_ref": "osm:node/436334326",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334331",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7999203,
+          21.2181142
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334331",
+        "osm_node_id": 436334331,
+        "x_m": 583015.3960300718,
+        "y_m": 2346496.985845964,
+        "source_ref": "osm:node/436334331",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334332",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8074859,
+          21.218809
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334332",
+        "osm_node_id": 436334332,
+        "x_m": 583800.197013717,
+        "y_m": 2346577.875407472,
+        "source_ref": "osm:node/436334332",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334334",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8073327,
+          21.218622
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334334",
+        "osm_node_id": 436334334,
+        "x_m": 583784.4028286849,
+        "y_m": 2346557.096445544,
+        "source_ref": "osm:node/436334334",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334336",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8068181,
+          21.2170494
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334336",
+        "osm_node_id": 436334336,
+        "x_m": 583731.8825261273,
+        "y_m": 2346382.7629030994,
+        "source_ref": "osm:node/436334336",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334338",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8065252,
+          21.2162056
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334338",
+        "osm_node_id": 436334338,
+        "x_m": 583701.9595693918,
+        "y_m": 2346289.213084411,
+        "source_ref": "osm:node/436334338",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334354",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8209423,
+          21.2146889
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334354",
+        "osm_node_id": 436334354,
+        "x_m": 585199.1259654349,
+        "y_m": 2346129.029643939,
+        "source_ref": "osm:node/436334354",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334355",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8105784,
+          21.2161133
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334355",
+        "osm_node_id": 436334355,
+        "x_m": 584122.677667849,
+        "y_m": 2346281.145425011,
+        "source_ref": "osm:node/436334355",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436334357",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8105854,
+          21.2150373
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436334357",
+        "osm_node_id": 436334357,
+        "x_m": 584124.0139383603,
+        "y_m": 2346162.05339292,
+        "source_ref": "osm:node/436334357",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_436352370",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8044415,
+          21.2218308
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_436352370",
+        "osm_node_id": 436352370,
+        "x_m": 583482.5364969707,
+        "y_m": 2346910.730755733,
+        "source_ref": "osm:node/436352370",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_4495433172",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7951073,
+          21.22044
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_4495433172",
+        "osm_node_id": 4495433172,
+        "x_m": 582514.5879246645,
+        "y_m": 2346751.8970346637,
+        "source_ref": "osm:node/4495433172",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_4495433174",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7877079,
+          21.2216469
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_4495433174",
+        "osm_node_id": 4495433174,
+        "x_m": 581745.9926040337,
+        "y_m": 2346881.6412370056,
+        "source_ref": "osm:node/4495433174",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_4495433177",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7871903,
+          21.2227232
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_4495433177",
+        "osm_node_id": 4495433177,
+        "x_m": 581691.6825921905,
+        "y_m": 2347000.502527386,
+        "source_ref": "osm:node/4495433177",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5051722071",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7932731,
+          21.2250485
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5051722071",
+        "osm_node_id": 5051722071,
+        "x_m": 582321.6727411674,
+        "y_m": 2347261.026951996,
+        "source_ref": "osm:node/5051722071",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5051722081",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.792625,
+          21.2249159
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5051722081",
+        "osm_node_id": 5051722081,
+        "x_m": 582254.4866832651,
+        "y_m": 2347246.013296872,
+        "source_ref": "osm:node/5051722081",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5051722087",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7936141,
+          21.2249508
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5051722087",
+        "osm_node_id": 5051722087,
+        "x_m": 582357.1158225522,
+        "y_m": 2347250.390601096,
+        "source_ref": "osm:node/5051722087",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5051722092",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7928574,
+          21.2253167
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5051722092",
+        "osm_node_id": 5051722092,
+        "x_m": 582278.3828269539,
+        "y_m": 2347290.4960815427,
+        "source_ref": "osm:node/5051722092",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5051722100",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8212226,
+          21.2169938
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5051722100",
+        "osm_node_id": 5051722100,
+        "x_m": 585226.8942276806,
+        "y_m": 2346384.2960787443,
+        "source_ref": "osm:node/5051722100",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5051722105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8213515,
+          21.2169566
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5051722105",
+        "osm_node_id": 5051722105,
+        "x_m": 585240.2935780117,
+        "y_m": 2346380.248036908,
+        "source_ref": "osm:node/5051722105",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5051722109",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8217046,
+          21.216678
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5051722109",
+        "osm_node_id": 5051722109,
+        "x_m": 585277.1004070783,
+        "y_m": 2346349.601642455,
+        "source_ref": "osm:node/5051722109",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5594830471",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7997843,
+          21.2190837
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5594830471",
+        "osm_node_id": 5594830471,
+        "x_m": 583000.7391606764,
+        "y_m": 2346604.2222831305,
+        "source_ref": "osm:node/5594830471",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873234856",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8093646,
+          21.2153838
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873234856",
+        "osm_node_id": 5873234856,
+        "x_m": 583997.1147840036,
+        "y_m": 2346199.757101681,
+        "source_ref": "osm:node/5873234856",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873234865",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8089509,
+          21.214672
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873234865",
+        "osm_node_id": 5873234865,
+        "x_m": 583954.580787051,
+        "y_m": 2346120.752967783,
+        "source_ref": "osm:node/5873234865",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235103",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.809136,
+          21.2152246
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235103",
+        "osm_node_id": 5873235103,
+        "x_m": 583973.4792046532,
+        "y_m": 2346182.0149749825,
+        "source_ref": "osm:node/5873235103",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235106",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8089997,
+          21.2154886
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235106",
+        "osm_node_id": 5873235106,
+        "x_m": 583959.1837512951,
+        "y_m": 2346211.1631936776,
+        "source_ref": "osm:node/5873235106",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8083813,
+          21.2156663
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235138",
+        "osm_node_id": 5873235138,
+        "x_m": 583894.9016914582,
+        "y_m": 2346230.503855488,
+        "source_ref": "osm:node/5873235138",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235142",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8079904,
+          21.2154728
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235142",
+        "osm_node_id": 5873235142,
+        "x_m": 583854.4408679811,
+        "y_m": 2346208.8794495724,
+        "source_ref": "osm:node/5873235142",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235145",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8077817,
+          21.2158403
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235145",
+        "osm_node_id": 5873235145,
+        "x_m": 583832.573064352,
+        "y_m": 2346249.4451896674,
+        "source_ref": "osm:node/5873235145",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235147",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8059793,
+          21.2144745
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235147",
+        "osm_node_id": 5873235147,
+        "x_m": 583646.2781897669,
+        "y_m": 2346097.3200135967,
+        "source_ref": "osm:node/5873235147",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235155",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8075018,
+          21.2140052
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235155",
+        "osm_node_id": 5873235155,
+        "x_m": 583804.5592302465,
+        "y_m": 2346046.181311548,
+        "source_ref": "osm:node/5873235155",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235181",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8060587,
+          21.2163398
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235181",
+        "osm_node_id": 5873235181,
+        "x_m": 583653.4677486742,
+        "y_m": 2346303.820253706,
+        "source_ref": "osm:node/5873235181",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235466",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8007047,
+          21.2167558
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235466",
+        "osm_node_id": 5873235466,
+        "x_m": 583097.5651523026,
+        "y_m": 2346347.044805937,
+        "source_ref": "osm:node/5873235466",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235481",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7991362,
+          21.218341
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235481",
+        "osm_node_id": 5873235481,
+        "x_m": 582933.8918086337,
+        "y_m": 2346521.6778702885,
+        "source_ref": "osm:node/5873235481",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235486",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7993349,
+          21.2179282
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235486",
+        "osm_node_id": 5873235486,
+        "x_m": 582954.7444853715,
+        "y_m": 2346476.0918025384,
+        "source_ref": "osm:node/5873235486",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235487",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.799292,
+          21.2177807
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235487",
+        "osm_node_id": 5873235487,
+        "x_m": 582950.3745526895,
+        "y_m": 2346459.7434923174,
+        "source_ref": "osm:node/5873235487",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235498",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8009755,
+          21.217609
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235498",
+        "osm_node_id": 5873235498,
+        "x_m": 583125.1924749466,
+        "y_m": 2346441.622237549,
+        "source_ref": "osm:node/5873235498",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235501",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8012213,
+          21.2177381
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235501",
+        "osm_node_id": 5873235501,
+        "x_m": 583150.630498505,
+        "y_m": 2346456.0405883933,
+        "source_ref": "osm:node/5873235501",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235577",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7948841,
+          21.2195712
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235577",
+        "osm_node_id": 5873235577,
+        "x_m": 582491.9064909244,
+        "y_m": 2346655.618842909,
+        "source_ref": "osm:node/5873235577",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235714",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7915727,
+          21.220529
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235714",
+        "osm_node_id": 5873235714,
+        "x_m": 582147.7078170024,
+        "y_m": 2346759.9092603615,
+        "source_ref": "osm:node/5873235714",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235904",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7874326,
+          21.2221502
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235904",
+        "osm_node_id": 5873235904,
+        "x_m": 581717.1442995393,
+        "y_m": 2346937.206024856,
+        "source_ref": "osm:node/5873235904",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235907",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7871694,
+          21.2218041
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235907",
+        "osm_node_id": 5873235907,
+        "x_m": 581690.0195208509,
+        "y_m": 2346898.7626249744,
+        "source_ref": "osm:node/5873235907",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235923",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7910633,
+          21.2215974
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235923",
+        "osm_node_id": 5873235923,
+        "x_m": 582094.2498661152,
+        "y_m": 2346877.8991708723,
+        "source_ref": "osm:node/5873235923",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235926",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7915673,
+          21.2218394
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235926",
+        "osm_node_id": 5873235926,
+        "x_m": 582146.4220334599,
+        "y_m": 2346904.9460827676,
+        "source_ref": "osm:node/5873235926",
+        "node_type": "junction",
+        "degree": 6,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235929",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7918811,
+          21.2213707
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235929",
+        "osm_node_id": 5873235929,
+        "x_m": 582179.2483248546,
+        "y_m": 2346853.2316391733,
+        "source_ref": "osm:node/5873235929",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235933",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7913411,
+          21.2211393
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235933",
+        "osm_node_id": 5873235933,
+        "x_m": 582123.3340100552,
+        "y_m": 2346827.3391930177,
+        "source_ref": "osm:node/5873235933",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235938",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7920911,
+          21.2234373
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235938",
+        "osm_node_id": 5873235938,
+        "x_m": 582199.8978177774,
+        "y_m": 2347082.079215289,
+        "source_ref": "osm:node/5873235938",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235942",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7915973,
+          21.2231692
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235942",
+        "osm_node_id": 5873235942,
+        "x_m": 582148.7993214282,
+        "y_m": 2347052.1485620397,
+        "source_ref": "osm:node/5873235942",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235946",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7923713,
+          21.2229456
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235946",
+        "osm_node_id": 5873235946,
+        "x_m": 582229.2496536736,
+        "y_m": 2347027.8016956346,
+        "source_ref": "osm:node/5873235946",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235947",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7921842,
+          21.2228914
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235947",
+        "osm_node_id": 5873235947,
+        "x_m": 582209.862242514,
+        "y_m": 2347021.7054461557,
+        "source_ref": "osm:node/5873235947",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235950",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7918275,
+          21.2226215
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235950",
+        "osm_node_id": 5873235950,
+        "x_m": 582172.9929819395,
+        "y_m": 2346991.6467186515,
+        "source_ref": "osm:node/5873235950",
+        "node_type": "junction",
+        "degree": 6,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235954",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8072109,
+          21.2190533
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235954",
+        "osm_node_id": 5873235954,
+        "x_m": 583771.5184565103,
+        "y_m": 2346604.7698847665,
+        "source_ref": "osm:node/5873235954",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235955",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8069255,
+          21.2187402
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235955",
+        "osm_node_id": 5873235955,
+        "x_m": 583742.0751403362,
+        "y_m": 2346569.963782809,
+        "source_ref": "osm:node/5873235955",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235959",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8078801,
+          21.2184672
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235959",
+        "osm_node_id": 5873235959,
+        "x_m": 583841.301844658,
+        "y_m": 2346540.252442658,
+        "source_ref": "osm:node/5873235959",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235964",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8071859,
+          21.2181776
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235964",
+        "osm_node_id": 5873235964,
+        "x_m": 583769.418098024,
+        "y_m": 2346507.8308902145,
+        "source_ref": "osm:node/5873235964",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235970",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8006287,
+          21.2205597
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235970",
+        "osm_node_id": 5873235970,
+        "x_m": 583087.5479772759,
+        "y_m": 2346768.0343461577,
+        "source_ref": "osm:node/5873235970",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235979",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8001423,
+          21.2201835
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235979",
+        "osm_node_id": 5873235979,
+        "x_m": 583037.2784679594,
+        "y_m": 2346726.139901847,
+        "source_ref": "osm:node/5873235979",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873235984",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8069417,
+          21.2174372
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873235984",
+        "osm_node_id": 5873235984,
+        "x_m": 583744.4916165239,
+        "y_m": 2346425.7514367807,
+        "source_ref": "osm:node/5873235984",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 4,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236088",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8064138,
+          21.2171672
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236088",
+        "osm_node_id": 5873236088,
+        "x_m": 583689.8556442831,
+        "y_m": 2346395.5876467973,
+        "source_ref": "osm:node/5873236088",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236092",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8072258,
+          21.2169358
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236092",
+        "osm_node_id": 5873236092,
+        "x_m": 583774.2599778266,
+        "y_m": 2346370.404935834,
+        "source_ref": "osm:node/5873236092",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236096",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8066869,
+          21.2166575
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236096",
+        "osm_node_id": 5873236096,
+        "x_m": 583718.4869059352,
+        "y_m": 2346339.3165607764,
+        "source_ref": "osm:node/5873236096",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236097",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8112092,
+          21.2157782
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236097",
+        "osm_node_id": 5873236097,
+        "x_m": 584188.33605388,
+        "y_m": 2346244.390614901,
+        "source_ref": "osm:node/5873236097",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236102",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8107503,
+          21.215576
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236102",
+        "osm_node_id": 5873236102,
+        "x_m": 584140.8230677407,
+        "y_m": 2346221.7663798616,
+        "source_ref": "osm:node/5873236102",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236106",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8103608,
+          21.2160289
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236106",
+        "osm_node_id": 5873236106,
+        "x_m": 584100.1416092095,
+        "y_m": 2346271.6880983394,
+        "source_ref": "osm:node/5873236106",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236107",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8113269,
+          21.2157476
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236107",
+        "osm_node_id": 5873236107,
+        "x_m": 584200.5690752391,
+        "y_m": 2346241.0662877024,
+        "source_ref": "osm:node/5873236107",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236113",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8107377,
+          21.2154803
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236113",
+        "osm_node_id": 5873236113,
+        "x_m": 584139.5695999829,
+        "y_m": 2346211.167244716,
+        "source_ref": "osm:node/5873236113",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236116",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8107045,
+          21.2159095
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236116",
+        "osm_node_id": 5873236116,
+        "x_m": 584135.8806196159,
+        "y_m": 2346258.6550817518,
+        "source_ref": "osm:node/5873236116",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236117",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8177555,
+          21.2179749
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236117",
+        "osm_node_id": 5873236117,
+        "x_m": 584866.497696104,
+        "y_m": 2346491.0253999094,
+        "source_ref": "osm:node/5873236117",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236125",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8184188,
+          21.2183233
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236125",
+        "osm_node_id": 5873236125,
+        "x_m": 584935.138942231,
+        "y_m": 2346529.9434604677,
+        "source_ref": "osm:node/5873236125",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236126",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.817043,
+          21.2181786
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236126",
+        "osm_node_id": 5873236126,
+        "x_m": 584792.4344968214,
+        "y_m": 2346513.1898900648,
+        "source_ref": "osm:node/5873236126",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236132",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8163482,
+          21.2178057
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236132",
+        "osm_node_id": 5873236132,
+        "x_m": 584720.537617971,
+        "y_m": 2346471.5438246825,
+        "source_ref": "osm:node/5873236132",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8159427,
+          21.2166124
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236137",
+        "osm_node_id": 5873236137,
+        "x_m": 584679.1335139906,
+        "y_m": 2346339.2477362836,
+        "source_ref": "osm:node/5873236137",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236142",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8154046,
+          21.2162902
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236142",
+        "osm_node_id": 5873236142,
+        "x_m": 584623.469980679,
+        "y_m": 2346303.2976409,
+        "source_ref": "osm:node/5873236142",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236145",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8156547,
+          21.2157341
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236145",
+        "osm_node_id": 5873236145,
+        "x_m": 584649.7440194481,
+        "y_m": 2346241.880041722,
+        "source_ref": "osm:node/5873236145",
+        "node_type": "junction",
+        "degree": 5,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236146",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8162775,
+          21.2160379
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236146",
+        "osm_node_id": 5873236146,
+        "x_m": 584714.2089168954,
+        "y_m": 2346275.838957612,
+        "source_ref": "osm:node/5873236146",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236151",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8149195,
+          21.2147105
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236151",
+        "osm_node_id": 5873236151,
+        "x_m": 584574.0233124995,
+        "y_m": 2346128.191091459,
+        "source_ref": "osm:node/5873236151",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236158",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8154167,
+          21.2150051
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236158",
+        "osm_node_id": 5873236158,
+        "x_m": 584625.4584012541,
+        "y_m": 2346161.064250314,
+        "source_ref": "osm:node/5873236158",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 4,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236165",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8199739,
+          21.2149698
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236165",
+        "osm_node_id": 5873236165,
+        "x_m": 585098.457241036,
+        "y_m": 2346159.5999255697,
+        "source_ref": "osm:node/5873236165",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236174",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.821161,
+          21.2148237
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236174",
+        "osm_node_id": 5873236174,
+        "x_m": 585221.7468832317,
+        "y_m": 2346144.067556577,
+        "source_ref": "osm:node/5873236174",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236177",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8205953,
+          21.2147944
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236177",
+        "osm_node_id": 5873236177,
+        "x_m": 585163.0512191572,
+        "y_m": 2346140.5201023486,
+        "source_ref": "osm:node/5873236177",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236194",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8155185,
+          21.2212967
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236194",
+        "osm_node_id": 5873236194,
+        "x_m": 584632.4363653234,
+        "y_m": 2346857.4976072116,
+        "source_ref": "osm:node/5873236194",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236195",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8182954,
+          21.2200861
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236195",
+        "osm_node_id": 5873236195,
+        "x_m": 584921.3232530113,
+        "y_m": 2346724.990986113,
+        "source_ref": "osm:node/5873236195",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236203",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8145465,
+          21.2211611
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236203",
+        "osm_node_id": 5873236203,
+        "x_m": 584531.6368636967,
+        "y_m": 2346841.9694114476,
+        "source_ref": "osm:node/5873236203",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236210",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8143104,
+          21.2210205
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236210",
+        "osm_node_id": 5873236210,
+        "x_m": 584507.2138229664,
+        "y_m": 2346826.281168981,
+        "source_ref": "osm:node/5873236210",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236214",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8063872,
+          21.2235241
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236214",
+        "osm_node_id": 5873236214,
+        "x_m": 583683.5104026218,
+        "y_m": 2347099.1791809024,
+        "source_ref": "osm:node/5873236214",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236219",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8058871,
+          21.2236678
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236219",
+        "osm_node_id": 5873236219,
+        "x_m": 583631.5285688713,
+        "y_m": 2347114.8200748735,
+        "source_ref": "osm:node/5873236219",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236220",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8060694,
+          21.223378
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236220",
+        "osm_node_id": 5873236220,
+        "x_m": 583650.6111855629,
+        "y_m": 2347082.8402615758,
+        "source_ref": "osm:node/5873236220",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236234",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7976386,
+          21.2237961
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236234",
+        "osm_node_id": 5873236234,
+        "x_m": 582775.4215219864,
+        "y_m": 2347124.6840381483,
+        "source_ref": "osm:node/5873236234",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236239",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7974008,
+          21.2244024
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236239",
+        "osm_node_id": 5873236239,
+        "x_m": 582750.4043724374,
+        "y_m": 2347191.6671569776,
+        "source_ref": "osm:node/5873236239",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236243",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8141733,
+          21.2190271
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236243",
+        "osm_node_id": 5873236243,
+        "x_m": 584494.1200815984,
+        "y_m": 2346605.5706572887,
+        "source_ref": "osm:node/5873236243",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236248",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8138569,
+          21.2196558
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236248",
+        "osm_node_id": 5873236248,
+        "x_m": 584460.9249710821,
+        "y_m": 2346674.988760764,
+        "source_ref": "osm:node/5873236248",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236253",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7978109,
+          21.2256962
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236253",
+        "osm_node_id": 5873236253,
+        "x_m": 582792.2426690386,
+        "y_m": 2347335.0841641594,
+        "source_ref": "osm:node/5873236253",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236254",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.794346,
+          21.2274019
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236254",
+        "osm_node_id": 5873236254,
+        "x_m": 582431.710337742,
+        "y_m": 2347522.068245549,
+        "source_ref": "osm:node/5873236254",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236257",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7985275,
+          21.2257937
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236257",
+        "osm_node_id": 5873236257,
+        "x_m": 582866.5564296752,
+        "y_m": 2347346.250922949,
+        "source_ref": "osm:node/5873236257",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873236270",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7982411,
+          21.2258747
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873236270",
+        "osm_node_id": 5873236270,
+        "x_m": 582836.7888442662,
+        "y_m": 2347355.0663443347,
+        "source_ref": "osm:node/5873236270",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237201",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8001975,
+          21.218964
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237201",
+        "osm_node_id": 5873237201,
+        "x_m": 583043.6896502622,
+        "y_m": 2346591.190180504,
+        "source_ref": "osm:node/5873237201",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237206",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7993652,
+          21.2192016
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237206",
+        "osm_node_id": 5873237206,
+        "x_m": 582957.1774246676,
+        "y_m": 2346617.0521732448,
+        "source_ref": "osm:node/5873237206",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237218",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7996437,
+          21.2186606
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237218",
+        "osm_node_id": 5873237218,
+        "x_m": 582986.3837101915,
+        "y_m": 2346557.318329255,
+        "source_ref": "osm:node/5873237218",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237220",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7959919,
+          21.2201857
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237220",
+        "osm_node_id": 5873237220,
+        "x_m": 582606.5358121231,
+        "y_m": 2346724.211634342,
+        "source_ref": "osm:node/5873237220",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237226",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7953666,
+          21.219911
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237226",
+        "osm_node_id": 5873237226,
+        "x_m": 582541.7930398243,
+        "y_m": 2346693.480646925,
+        "source_ref": "osm:node/5873237226",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237233",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7953261,
+          21.2198099
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237233",
+        "osm_node_id": 5873237233,
+        "x_m": 582537.6460432914,
+        "y_m": 2346682.2694219477,
+        "source_ref": "osm:node/5873237233",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237237",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7955901,
+          21.2193669
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237237",
+        "osm_node_id": 5873237237,
+        "x_m": 582565.2912874882,
+        "y_m": 2346633.374305405,
+        "source_ref": "osm:node/5873237237",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237245",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7913055,
+          21.2210298
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237245",
+        "osm_node_id": 5873237245,
+        "x_m": 582119.6999516516,
+        "y_m": 2346815.200881702,
+        "source_ref": "osm:node/5873237245",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237249",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7907572,
+          21.2207649
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237249",
+        "osm_node_id": 5873237249,
+        "x_m": 582062.9425478141,
+        "y_m": 2346785.5964475665,
+        "source_ref": "osm:node/5873237249",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237250",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7879316,
+          21.2225075
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237250",
+        "osm_node_id": 5873237250,
+        "x_m": 581768.7344090632,
+        "y_m": 2346977.01094128,
+        "source_ref": "osm:node/5873237250",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237264",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7858809,
+          21.2229014
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237264",
+        "osm_node_id": 5873237264,
+        "x_m": 581555.6936525742,
+        "y_m": 2347019.55097652,
+        "source_ref": "osm:node/5873237264",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237268",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7859656,
+          21.2221555
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237268",
+        "osm_node_id": 5873237268,
+        "x_m": 581564.8938885238,
+        "y_m": 2346937.035893248,
+        "source_ref": "osm:node/5873237268",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237275",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7860763,
+          21.2234995
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237275",
+        "osm_node_id": 5873237275,
+        "x_m": 581575.6436534144,
+        "y_m": 2347085.8514211094,
+        "source_ref": "osm:node/5873237275",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237277",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7874581,
+          21.2222538
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237277",
+        "osm_node_id": 5873237277,
+        "x_m": 581719.7336773757,
+        "y_m": 2346948.6859924397,
+        "source_ref": "osm:node/5873237277",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237598",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7994548,
+          21.2182488
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237598",
+        "osm_node_id": 5873237598,
+        "x_m": 582967.0090644961,
+        "y_m": 2346511.639800955,
+        "source_ref": "osm:node/5873237598",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237646",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8096444,
+          21.2162565
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237646",
+        "osm_node_id": 5873237646,
+        "x_m": 584025.6603100508,
+        "y_m": 2346296.499308247,
+        "source_ref": "osm:node/5873237646",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_5873237654",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8098992,
+          21.216765
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_5873237654",
+        "osm_node_id": 5873237654,
+        "x_m": 584051.8170692291,
+        "y_m": 2346352.917275919,
+        "source_ref": "osm:node/5873237654",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_8737723563",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8186231,
+          21.2137834
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_8737723563",
+        "osm_node_id": 8737723563,
+        "x_m": 584958.9405045239,
+        "y_m": 2346027.559012202,
+        "source_ref": "osm:node/8737723563",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_8737723580",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8151576,
+          21.2142023
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_8737723580",
+        "osm_node_id": 8737723580,
+        "x_m": 584599.0246658932,
+        "y_m": 2346072.0687660133,
+        "source_ref": "osm:node/8737723580",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_8737723598",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8185695,
+          21.213662
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_8737723598",
+        "osm_node_id": 8737723598,
+        "x_m": 584953.4469380483,
+        "y_m": 2346014.093222089,
+        "source_ref": "osm:node/8737723598",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_8737723600",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8152862,
+          21.2146019
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_8737723600",
+        "osm_node_id": 8737723600,
+        "x_m": 584612.1439998016,
+        "y_m": 2346116.3667618786,
+        "source_ref": "osm:node/8737723600",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 4,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_8737738129",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8180743,
+          21.213389
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_8737738129",
+        "osm_node_id": 8737738129,
+        "x_m": 584902.2072154966,
+        "y_m": 2345983.6108800224,
+        "source_ref": "osm:node/8737738129",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_8737738132",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8149186,
+          21.2134652
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_8737738132",
+        "osm_node_id": 8737738132,
+        "x_m": 584574.6393391563,
+        "y_m": 2345990.3560080347,
+        "source_ref": "osm:node/8737738132",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_8737738140",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8183913,
+          21.2137154
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_8737738140",
+        "osm_node_id": 8737738140,
+        "x_m": 584934.9213549421,
+        "y_m": 2346019.9081350886,
+        "source_ref": "osm:node/8737738140",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_10690742317",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7979758,
+          21.2208436
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_10690742317",
+        "osm_node_id": 10690742317,
+        "x_m": 582812.0639752701,
+        "y_m": 2346798.0670724725,
+        "source_ref": "osm:node/10690742317",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_10690742318",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7971772,
+          21.2206725
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_10690742318",
+        "osm_node_id": 10690742318,
+        "x_m": 582729.2785374743,
+        "y_m": 2346778.7114764447,
+        "source_ref": "osm:node/10690742318",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_10690742321",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7959547,
+          21.2204306
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_10690742321",
+        "osm_node_id": 10690742321,
+        "x_m": 582602.5387740966,
+        "y_m": 2346751.29862139,
+        "source_ref": "osm:node/10690742321",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_10690742325",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7956273,
+          21.2202905
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_10690742325",
+        "osm_node_id": 10690742325,
+        "x_m": 582568.6381992209,
+        "y_m": 2346735.6210259707,
+        "source_ref": "osm:node/10690742325",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_10690742339",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7970783,
+          21.2198737
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_10690742339",
+        "osm_node_id": 10690742339,
+        "x_m": 582719.459650634,
+        "y_m": 2346690.2457474666,
+        "source_ref": "osm:node/10690742339",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_10690742345",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7989213,
+          21.221053
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_10690742345",
+        "osm_node_id": 10690742345,
+        "x_m": 582910.0734917502,
+        "y_m": 2346821.7392209675,
+        "source_ref": "osm:node/10690742345",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_10690742350",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8003069,
+          21.2206526
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_10690742350",
+        "osm_node_id": 10690742350,
+        "x_m": 583054.0986514775,
+        "y_m": 2346778.1479597166,
+        "source_ref": "osm:node/10690742350",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_10690742354",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8007445,
+          21.2214456
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_10690742354",
+        "osm_node_id": 10690742354,
+        "x_m": 583099.0699744795,
+        "y_m": 2346866.1497906237,
+        "source_ref": "osm:node/10690742354",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11147976915",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8095542,
+          21.2193186
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11147976915",
+        "osm_node_id": 11147976915,
+        "x_m": 584014.5655550666,
+        "y_m": 2346635.376273039,
+        "source_ref": "osm:node/11147976915",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11147976919",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8058858,
+          21.2203854
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11147976919",
+        "osm_node_id": 11147976919,
+        "x_m": 583633.2435337116,
+        "y_m": 2346751.510974951,
+        "source_ref": "osm:node/11147976919",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11147976920",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8156148,
+          21.2162309
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11147976920",
+        "osm_node_id": 11147976920,
+        "x_m": 584645.3196476582,
+        "y_m": 2346296.8464647518,
+        "source_ref": "osm:node/11147976920",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11147976932",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8155721,
+          21.2163313
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11147976932",
+        "osm_node_id": 11147976932,
+        "x_m": 584640.8307280804,
+        "y_m": 2346307.93629688,
+        "source_ref": "osm:node/11147976932",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11148398466",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8115897,
+          21.2197368
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11148398466",
+        "osm_node_id": 11148398466,
+        "x_m": 584225.5804643143,
+        "y_m": 2346682.74603139,
+        "source_ref": "osm:node/11148398466",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11148398467",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8118349,
+          21.219699
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11148398467",
+        "osm_node_id": 11148398467,
+        "x_m": 584251.0496816635,
+        "y_m": 2346678.692678809,
+        "source_ref": "osm:node/11148398467",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11148398470",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8112844,
+          21.2198603
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11148398470",
+        "osm_node_id": 11148398470,
+        "x_m": 584193.8252465116,
+        "y_m": 2346696.2530591637,
+        "source_ref": "osm:node/11148398470",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11148398485",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8065058,
+          21.2212383
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11148398485",
+        "osm_node_id": 11148398485,
+        "x_m": 583697.1080539997,
+        "y_m": 2346846.2408954073,
+        "source_ref": "osm:node/11148398485",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11148398491",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8096266,
+          21.2203383
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11148398491",
+        "osm_node_id": 11148398491,
+        "x_m": 584021.5022230102,
+        "y_m": 2346748.278994163,
+        "source_ref": "osm:node/11148398491",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11149335746",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8056159,
+          21.2220274
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11149335746",
+        "osm_node_id": 11149335746,
+        "x_m": 583604.3074240105,
+        "y_m": 2346933.111110927,
+        "source_ref": "osm:node/11149335746",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11149335752",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8048666,
+          21.2217094
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11149335752",
+        "osm_node_id": 11149335752,
+        "x_m": 583526.7225918047,
+        "y_m": 2346897.5180405034,
+        "source_ref": "osm:node/11149335752",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11149335758",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8059726,
+          21.221392
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11149335758",
+        "osm_node_id": 11149335758,
+        "x_m": 583641.6845814693,
+        "y_m": 2346862.9711143947,
+        "source_ref": "osm:node/11149335758",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11149335767",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8044818,
+          21.2217905
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11149335767",
+        "osm_node_id": 11149335767,
+        "x_m": 583486.741587118,
+        "y_m": 2346906.291459028,
+        "source_ref": "osm:node/11149335767",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_11149335768",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8047269,
+          21.2217493
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_11149335768",
+        "osm_node_id": 11149335768,
+        "x_m": 583512.2017683488,
+        "y_m": 2346901.860600498,
+        "source_ref": "osm:node/11149335768",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13464603763",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8024834,
+          21.2162359
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13464603763",
+        "osm_node_id": 13464603763,
+        "x_m": 583282.460249779,
+        "y_m": 2346290.435114157,
+        "source_ref": "osm:node/13464603763",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13464603771",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8008241,
+          21.2178529
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13464603771",
+        "osm_node_id": 13464603771,
+        "x_m": 583109.3428649879,
+        "y_m": 2346468.538474992,
+        "source_ref": "osm:node/13464603771",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13464603778",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8008031,
+          21.2170845
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13464603778",
+        "osm_node_id": 13464603778,
+        "x_m": 583107.59361526,
+        "y_m": 2346383.478162774,
+        "source_ref": "osm:node/13464603778",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13464603797",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7972237,
+          21.215912
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13464603797",
+        "osm_node_id": 13464603797,
+        "x_m": 582736.7580444003,
+        "y_m": 2346251.8267426984,
+        "source_ref": "osm:node/13464603797",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13464621303",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7980781,
+          21.2158668
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13464621303",
+        "osm_node_id": 13464621303,
+        "x_m": 582825.4581015193,
+        "y_m": 2346247.270620842,
+        "source_ref": "osm:node/13464621303",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13464621304",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7979421,
+          21.2154408
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13464621304",
+        "osm_node_id": 13464621304,
+        "x_m": 582811.5808354137,
+        "y_m": 2346200.0482892497,
+        "source_ref": "osm:node/13464621304",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13464621310",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7990145,
+          21.2169423
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13464621310",
+        "osm_node_id": 13464621310,
+        "x_m": 582922.0426401702,
+        "y_m": 2346366.8009928227,
+        "source_ref": "osm:node/13464621310",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13464621316",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8126874,
+          21.2143978
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13464621316",
+        "osm_node_id": 13464621316,
+        "x_m": 584342.5374755901,
+        "y_m": 2346092.389488574,
+        "source_ref": "osm:node/13464621316",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13464621372",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7870231,
+          21.2218468
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13464621372",
+        "osm_node_id": 13464621372,
+        "x_m": 581674.8127461361,
+        "y_m": 2346903.413299734,
+        "source_ref": "osm:node/13464621372",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13464621384",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7878122,
+          21.2185317
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13464621384",
+        "osm_node_id": 13464621384,
+        "x_m": 581758.5331715267,
+        "y_m": 2346536.8942270973,
+        "source_ref": "osm:node/13464621384",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700095",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8133886,
+          21.2129077
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700095",
+        "osm_node_id": 13466700095,
+        "x_m": 584416.1605147223,
+        "y_m": 2345927.8332512006,
+        "source_ref": "osm:node/13466700095",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700129",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8151243,
+          21.2140933
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700129",
+        "osm_node_id": 13466700129,
+        "x_m": 584595.6306502435,
+        "y_m": 2346059.9864318036,
+        "source_ref": "osm:node/13466700129",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700133",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8153993,
+          21.2136423
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700133",
+        "osm_node_id": 13466700133,
+        "x_m": 584624.4293464994,
+        "y_m": 2346010.2149764835,
+        "source_ref": "osm:node/13466700133",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700134",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8175171,
+          21.2130305
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700134",
+        "osm_node_id": 13466700134,
+        "x_m": 584844.5812859472,
+        "y_m": 2345943.6320065553,
+        "source_ref": "osm:node/13466700134",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700139",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8180469,
+          21.2132921
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700139",
+        "osm_node_id": 13466700139,
+        "x_m": 584899.4188306927,
+        "y_m": 2345972.8709163372,
+        "source_ref": "osm:node/13466700139",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700144",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8178021,
+          21.2125928
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700144",
+        "osm_node_id": 13466700144,
+        "x_m": 584874.4112263337,
+        "y_m": 2345895.3384170854,
+        "source_ref": "osm:node/13466700144",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700147",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8151358,
+          21.214131
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700147",
+        "osm_node_id": 13466700147,
+        "x_m": 584596.8027256704,
+        "y_m": 2346064.1653581006,
+        "source_ref": "osm:node/13466700147",
+        "node_type": "junction",
+        "degree": 2,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700153",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8162574,
+          21.2133944
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700153",
+        "osm_node_id": 13466700153,
+        "x_m": 584713.6313046762,
+        "y_m": 2345983.235341598,
+        "source_ref": "osm:node/13466700153",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700158",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8163949,
+          21.2131307
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700158",
+        "osm_node_id": 13466700158,
+        "x_m": 584728.0526770786,
+        "y_m": 2345954.121581147,
+        "source_ref": "osm:node/13466700158",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 3,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700159",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8166683,
+          21.2132757
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700159",
+        "osm_node_id": 13466700159,
+        "x_m": 584756.3456451894,
+        "y_m": 2345970.317076327,
+        "source_ref": "osm:node/13466700159",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700164",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8159378,
+          21.2117353
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700164",
+        "osm_node_id": 13466700164,
+        "x_m": 584681.4068855684,
+        "y_m": 2345799.4287868296,
+        "source_ref": "osm:node/13466700164",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700175",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8145109,
+          21.2122299
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700175",
+        "osm_node_id": 13466700175,
+        "x_m": 584533.0282666982,
+        "y_m": 2345853.410541994,
+        "source_ref": "osm:node/13466700175",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700176",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8174115,
+          21.211391
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700176",
+        "osm_node_id": 13466700176,
+        "x_m": 584834.5580079149,
+        "y_m": 2345762.1091997656,
+        "source_ref": "osm:node/13466700176",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700181",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.808567,
+          21.217868
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700181",
+        "osm_node_id": 13466700181,
+        "x_m": 583912.9301803263,
+        "y_m": 2346474.2947081532,
+        "source_ref": "osm:node/13466700181",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700184",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8075802,
+          21.2184722
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700184",
+        "osm_node_id": 13466700184,
+        "x_m": 583810.1740511155,
+        "y_m": 2346540.6470431886,
+        "source_ref": "osm:node/13466700184",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13466700185",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8073206,
+          21.2185854
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13466700185",
+        "osm_node_id": 13466700185,
+        "x_m": 583783.1676980987,
+        "y_m": 2346553.039015398,
+        "source_ref": "osm:node/13466700185",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13503987131",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7996181,
+          21.2185905
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13503987131",
+        "osm_node_id": 13503987131,
+        "x_m": 582983.7660277692,
+        "y_m": 2346549.545987609,
+        "source_ref": "osm:node/13503987131",
+        "node_type": "junction",
+        "degree": 3,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13503987136",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8000701,
+          21.220721
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13503987136",
+        "osm_node_id": 13503987136,
+        "x_m": 583029.4846106608,
+        "y_m": 2346785.594478992,
+        "source_ref": "osm:node/13503987136",
+        "node_type": "endpoint",
+        "degree": 1,
+        "incident_way_count": 1,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_node_13503987138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7998637,
+          21.2207644
+        ]
+      },
+      "properties": {
+        "node_id": "osm_node_13503987138",
+        "osm_node_id": 13503987138,
+        "x_m": 583008.0395714814,
+        "y_m": 2346790.2898868197,
+        "source_ref": "osm:node/13503987138",
+        "node_type": "junction",
+        "degree": 4,
+        "incident_way_count": 2,
+        "dataset_version": "vvnb_physical_graph_20261211_v1",
+        "confidence": "source_osm_node"
+      }
+    }
+  ]
+}

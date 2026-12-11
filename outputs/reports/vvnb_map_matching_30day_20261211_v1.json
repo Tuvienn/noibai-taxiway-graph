@@ -1,0 +1,111 @@
+{
+  "dataset_version": "vvnb_map_matching_30day_20261211_v1",
+  "created_at": "2026-12-11T15:41:37+07:00",
+  "input": {
+    "path": "/Users/vientu/NCKH/VVNB_ground_all (1).csv",
+    "records_total": 2716618,
+    "records_valid_coordinates": 2716618,
+    "records_invalid_coordinates": 0,
+    "columns": [
+      "unix_time",
+      "icao24",
+      "callsign",
+      "latitude",
+      "longitude",
+      "speed_mps",
+      "heading",
+      "onground",
+      "lastposupdate",
+      "lastcontact",
+      "airport",
+      "timestamp_utc",
+      "timestamp_vn",
+      "speed_knots",
+      "position_age_s",
+      "contact_age_s"
+    ],
+    "timestamp_column": "timestamp_vn",
+    "ground_column": "onground",
+    "airport_values": {
+      "VVNB": 2716618
+    },
+    "ground_status_values": {
+      "True": 2716618
+    },
+    "time_min": "2026-11-01 00:00:00+07:00",
+    "time_max": "2026-11-30 23:57:09+07:00",
+    "distinct_days_with_data": 29,
+    "missing_days_between_min_max": [
+      "2026-11-11"
+    ],
+    "daily_counts": {
+      "2026-11-01": 99833,
+      "2026-11-02": 103367,
+      "2026-11-03": 106151,
+      "2026-11-04": 72754,
+      "2026-11-05": 103498,
+      "2026-11-06": 93050,
+      "2026-11-07": 97310,
+      "2026-11-08": 116647,
+      "2026-11-09": 74790,
+      "2026-11-10": 36457,
+      "2026-11-12": 72246,
+      "2026-11-13": 78298,
+      "2026-11-14": 101712,
+      "2026-11-15": 99855,
+      "2026-11-16": 99433,
+      "2026-11-17": 99073,
+      "2026-11-18": 93588,
+      "2026-11-19": 96496,
+      "2026-11-20": 121881,
+      "2026-11-21": 109560,
+      "2026-11-22": 122846,
+      "2026-11-23": 81217,
+      "2026-11-24": 95508,
+      "2026-11-25": 30060,
+      "2026-11-26": 72775,
+      "2026-11-27": 121021,
+      "2026-11-28": 110288,
+      "2026-11-29": 109008,
+      "2026-11-30": 97896
+    }
+  },
+  "graph": {
+    "path": "/Users/vientu/NCKH/noibai_taxiway_graph/outputs/graphs/vvnb_physical_graph_20261211_v1_edges.csv",
+    "segments": 262,
+    "spatial_index_cell_size_m": 250.0
+  },
+  "thresholds": [
+    {
+      "threshold_m": 25.0,
+      "matched": 1822375,
+      "unmatched": 894243,
+      "match_rate": 0.670825,
+      "mean_matched_distance_m": 4.235
+    },
+    {
+      "threshold_m": 50.0,
+      "matched": 2041238,
+      "unmatched": 675380,
+      "match_rate": 0.751389,
+      "mean_matched_distance_m": 7.824
+    },
+    {
+      "threshold_m": 75.0,
+      "matched": 2195063,
+      "unmatched": 521555,
+      "match_rate": 0.808013,
+      "mean_matched_distance_m": 11.856
+    }
+  ],
+  "interpretation": {
+    "status": "full_stream_completed",
+    "ground_status_inferred": false,
+    "note": "Ngày không có bản ghi được giữ là missing; không nội suy."
+  },
+  "outputs": {
+    "matches_csv": "/Users/vientu/NCKH/noibai_taxiway_graph/data/processed/vvnb_map_matching_30day_20261211_v1.csv",
+    "report_json": "/Users/vientu/NCKH/noibai_taxiway_graph/outputs/reports/vvnb_map_matching_30day_20261211_v1.json",
+    "report_markdown": "/Users/vientu/NCKH/noibai_taxiway_graph/outputs/reports/vvnb_map_matching_30day_20261211_v1.md"
+  }
+}

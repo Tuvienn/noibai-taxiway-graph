@@ -1,0 +1,303 @@
+{
+  "manifest_id": "vvnb_handoff_manifest_20261211_v1",
+  "created_at": "2026-12-11",
+  "status": "handoff_ready_with_documented_limitations",
+  "scope": "Primary handoff artifacts only; this manifest intentionally excludes itself.",
+  "external_inputs": [
+    {
+      "path": "/Users/vientu/NCKH/VVNB_ground_all (1).csv",
+      "role": "aircraft ground trajectory source",
+      "included_in_project": false,
+      "size_bytes": 536083834,
+      "sha256": "cd2495873b11a091ed266eb955c4c713f756184497c218f899c17e5696e61b2d",
+      "note": "A copy and checksum are required for full reproduction on another machine."
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "data/raw/osm/vvnb_osm_mvp_20261210.json",
+      "role": "immutable OSM raw snapshot",
+      "size_bytes": 129273,
+      "sha256": "95b419f25f90fcd7ce4e6b1a3528da59f1b3f915bebe704a4a882014875e79b8"
+    },
+    {
+      "path": "data/raw/osm/vvnb_osm_mvp_20261210.manifest.json",
+      "role": "raw provenance manifest",
+      "size_bytes": 2161,
+      "sha256": "3ee31a15cf775ad8db4287bde64af3913e179011761db8c94f30d4425437c2b6"
+    },
+    {
+      "path": "data/processed/vvnb_roi_spec_20261211_v1.json",
+      "role": "dual ROI machine-readable specification",
+      "size_bytes": 3020,
+      "sha256": "6e911ae45363a4fa6f776faef01db90b78d9335dc4ed7ccf882d0dfbfeb567d4"
+    },
+    {
+      "path": "data/processed/vvnb_spatial_normalized_20261211_v2.json",
+      "role": "normalized spatial dataset",
+      "size_bytes": 379299,
+      "sha256": "3ce1c3bbe9964d807ef5f3c7667685996488297372a421f4873a87aede09ecc4"
+    },
+    {
+      "path": "data/processed/vvnb_spatial_normalized_20261211_v2.manifest.json",
+      "role": "normalized provenance manifest",
+      "size_bytes": 1086,
+      "sha256": "01168d78cc4eb2ab33f7d2fa498b6f9d93ac958b55573d7a862b186cbe4c7a53"
+    },
+    {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1_nodes.csv",
+      "role": "Physical Graph nodes CSV",
+      "size_bytes": 33397,
+      "sha256": "1ff58993e8f8904ec01f5f3b1146695cadc3e25e70c7492e80d043ef5d63e194"
+    },
+    {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1_edges.csv",
+      "role": "Physical Graph edges CSV",
+      "size_bytes": 128966,
+      "sha256": "fff0ff8f21337004440896ab0b96ca200dc0adf16115b9b4ec82e0f7c39ece96"
+    },
+    {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1_nodes.geojson",
+      "role": "Physical Graph nodes GeoJSON",
+      "size_bytes": 118855,
+      "sha256": "77272a62f8132f28e80d4e22d938e6269507373b76907e9880cdba444df3acf2"
+    },
+    {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1_edges.geojson",
+      "role": "Physical Graph edges GeoJSON",
+      "size_bytes": 311738,
+      "sha256": "ef48273a9459903081032d0abfe73a8dbfae459270daafa9142c3cc548631b7f"
+    },
+    {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1.graphml",
+      "role": "Physical Graph GraphML",
+      "size_bytes": 222358,
+      "sha256": "b9c98d7375795e7ed320c4dc0fdbb08b3752982d8ca1e3bf26670bc56e16cd7f"
+    },
+    {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1.manifest.json",
+      "role": "Physical Graph manifest",
+      "size_bytes": 2417,
+      "sha256": "c66a343f4be0376aab21edca662c951daa40f2568aac8f98e7df600a54b6b3f1"
+    },
+    {
+      "path": "outputs/graphs/vvnb_segment_graph_20261211_v1_nodes.csv",
+      "role": "Segment Graph nodes CSV",
+      "size_bytes": 77820,
+      "sha256": "49282d32e8d9ff9edd7adf81a6c16658635ec30eec721beffae571d445d42609"
+    },
+    {
+      "path": "outputs/graphs/vvnb_segment_graph_20261211_v1_edges.csv",
+      "role": "Segment Graph adjacency CSV",
+      "size_bytes": 131330,
+      "sha256": "a9c9e106a6592e874d3982c3fa281066bd8c94535a0a884bd3064a1d858bc987"
+    },
+    {
+      "path": "outputs/graphs/vvnb_segment_graph_20261211_v1_nodes.geojson",
+      "role": "Segment Graph nodes GeoJSON",
+      "size_bytes": 277273,
+      "sha256": "296b5a0d17bb4442b581e167bdf098c5b4b1c2db1e456e175c6aa6ef6137d34c"
+    },
+    {
+      "path": "outputs/graphs/vvnb_segment_graph_20261211_v1_edges.geojson",
+      "role": "Segment Graph adjacency GeoJSON",
+      "size_bytes": 460387,
+      "sha256": "741629993f72eff47bcd149764e7ef8a08c3a84196958d665417750ce5dcf5ea"
+    },
+    {
+      "path": "outputs/graphs/vvnb_segment_graph_20261211_v1.graphml",
+      "role": "Segment Graph GraphML",
+      "size_bytes": 406341,
+      "sha256": "9032d2d0d30d63b5bf92c48584821115a4b2a3c19f5c885398e573528a932094"
+    },
+    {
+      "path": "outputs/graphs/vvnb_segment_graph_20261211_v1.manifest.json",
+      "role": "Segment Graph manifest",
+      "size_bytes": 2163,
+      "sha256": "417c1ca7ff54b65ca4cf6ca829a76982748e0c7cb78fd0a2e1479900ba2602e0"
+    },
+    {
+      "path": "data/processed/vvnb_map_matching_30day_20261211_v1.csv",
+      "role": "30-day aircraft map matching output",
+      "size_bytes": 559606779,
+      "sha256": "4685f500a5087c1a55a4324669ece467b3433e705b0ad89bc67550b2dc3d5e61"
+    },
+    {
+      "path": "outputs/reports/vvnb_map_matching_30day_20261211_v1.json",
+      "role": "map matching metrics",
+      "size_bytes": 3094,
+      "sha256": "cb35382fb62d6ac2e2b1c5c768be22d48f936aca9c490375c1175ffc7d6f5fc9"
+    },
+    {
+      "path": "data/processed/vvnb_trajectory_qc_20261211_v1.csv",
+      "role": "trajectory continuity derived table",
+      "size_bytes": 796446373,
+      "sha256": "49e0cf3b811432fa01721c50c27b5c36747a38781ec58ef915b4a38b985e83e7"
+    },
+    {
+      "path": "outputs/reports/vvnb_trajectory_continuity_map_matching_qc_20261211_v1.json",
+      "role": "trajectory continuity metrics",
+      "size_bytes": 3670,
+      "sha256": "a4a011b5097797f57eecb189a625ce27d8015cef86610d33ad04f5852893cb32"
+    },
+    {
+      "path": "data/processed/vvnb_segment_time_5min_20261211_v1.csv",
+      "role": "five-minute segment-time aggregation",
+      "size_bytes": 4188365,
+      "sha256": "0e5e7c75e3c7a5f43f206ba75778b29d448c6eb5e532c1d3fc038cd309516d0a"
+    },
+    {
+      "path": "data/processed/vvnb_segment_time_1min_20261211_v1.csv",
+      "role": "one-minute sensitivity aggregation",
+      "size_bytes": 7950549,
+      "sha256": "891c587700079e097236be9c57000908977f0921931ce7f4be34f4700d1754fb"
+    },
+    {
+      "path": "data/processed/vvnb_features_5min_20261211_v1.csv",
+      "role": "Feature Engineering V1 five-minute table",
+      "size_bytes": 5857165,
+      "sha256": "112e3c13771ce62ab9ec8bb486e635c4daae3778856deac5dd42911478c9b5ba"
+    },
+    {
+      "path": "data/processed/vvnb_features_1min_20261211_v1.csv",
+      "role": "Feature Engineering V1 one-minute sensitivity table",
+      "size_bytes": 10951313,
+      "sha256": "05f744ef67d530e1d4abb2f6baf68a2cc1893c71ad4172ba659028cb4158cc58"
+    },
+    {
+      "path": "outputs/reports/vvnb_feature_validation_20261211_v1.json",
+      "role": "Feature V1 validation metrics",
+      "size_bytes": 9136,
+      "sha256": "6a389345cbe515e9a03b081905bac8768a8ec91f92b1ee6287433c2677997625"
+    },
+    {
+      "path": "outputs/maps/vvnb_physical_graph_20261211_v1_qc.png",
+      "role": "Physical Graph QC map",
+      "size_bytes": 202568,
+      "sha256": "b06031b28d7ab7440c6468d5f8ea456ac611dcc647db861797e2fd3e9f9caaef"
+    },
+    {
+      "path": "outputs/maps/vvnb_map_matching_pilot_20261211_v1.png",
+      "role": "Map Matching pilot map",
+      "size_bytes": 145914,
+      "sha256": "57a93471c706b4409632de2447972cbeb51f71021c95e1af731e6823de8901a9"
+    },
+    {
+      "path": "outputs/maps/vvnb_feature_validation_20261211_v1.png",
+      "role": "Feature V1 validation map",
+      "size_bytes": 126040,
+      "sha256": "685b051ca3ce60e2f9913951a0c8b7d6d78043b678eaf271188187d2f515b5e2"
+    },
+    {
+      "path": "outputs/maps/vvnb_spatial_overview_20261211_v1.png",
+      "role": "normalized VVNB spatial overview map",
+      "size_bytes": 319481,
+      "sha256": "e1b1f39c9b2cad9504c845bda3f61781d55851bcc65ce4fa6de6bdf942381621"
+    },
+    {
+      "path": "outputs/reports/vvnb_physical_graph_20261211_v1_qc.json",
+      "role": "Physical Graph QC metrics",
+      "size_bytes": 2917,
+      "sha256": "c6d35fe4340a12555cf0222c83d471dbe7b3d3af91281bc64df9bd2342a7d7c1"
+    },
+    {
+      "path": "outputs/reports/vvnb_physical_graph_20261211_v1_qc.md",
+      "role": "Physical Graph QC report",
+      "size_bytes": 1655,
+      "sha256": "5176017989bcb645475bd7c83caa620de147c2d1c776b85d5310ab66a04064c2"
+    },
+    {
+      "path": "outputs/reports/vvnb_map_matching_30day_20261211_v1.md",
+      "role": "Map Matching report",
+      "size_bytes": 791,
+      "sha256": "52db15b6efcbe7b7ebb4b67a3931d0a7c883401c5a660ad790424498aca3e61e"
+    },
+    {
+      "path": "outputs/reports/vvnb_trajectory_cleaning_qc_20261211_v1.json",
+      "role": "Trajectory cleaning QC metrics",
+      "size_bytes": 2469,
+      "sha256": "539c497a5d2004f3304be2145fc378e250405bb66dfa1de4b7bbcd3273a64f01"
+    },
+    {
+      "path": "outputs/reports/vvnb_segment_time_aggregation_20261211_v1.md",
+      "role": "Segment-time aggregation report",
+      "size_bytes": 2833,
+      "sha256": "f5c3b5784bcbf1eb3cc5d127235997e8bfcb01241d8a65857892a1602d10b62f"
+    },
+    {
+      "path": "outputs/reports/vvnb_feature_engineering_v1_20261211.md",
+      "role": "Feature Engineering V1 report",
+      "size_bytes": 669,
+      "sha256": "24931eb1896d4b945e4fe33d2b5c291c55a8c3214477902cc3da04227b66fec6"
+    },
+    {
+      "path": "outputs/reports/vvnb_source_survey_20261211.md",
+      "role": "Source survey report",
+      "size_bytes": 4344,
+      "sha256": "7f869cf7bb0161bf8b44c30771a90a136c3f95b41205f8f66b728ccedc611a43"
+    },
+    {
+      "path": "scripts/plot_vvnb_spatial_overview.py",
+      "role": "reproducible normalized VVNB spatial overview plotting script",
+      "size_bytes": 5631,
+      "sha256": "87dfa9e2b305ba3727b3d485078aef0bc057973765e4f3cc0a799ab73e70bc98"
+    },
+    {
+      "path": "notebooks/01_vvnb_spatial_data_understanding.ipynb",
+      "role": "reproducible Data Understanding notebook",
+      "size_bytes": 596885,
+      "sha256": "2aff0df2ee52853cad65ffcf76de326d84b01d3712fb2df7f5a7d7db801f2f69"
+    },
+    {
+      "path": "outputs/reports/vvnb_gmc_aip_osm_crosscheck_20261211_v1.md",
+      "role": "official GMC/AIP to OSM cross-check",
+      "size_bytes": 5574,
+      "sha256": "7cbda188c3fb779e15d161059e64e52188daf079489d9f3ecd429ee303ca1d02"
+    },
+    {
+      "path": "outputs/reports/vvnb_roi_decision_20261211_v1.md",
+      "role": "dual ROI decision",
+      "size_bytes": 3619,
+      "sha256": "157e1f299f7a91b572cb43e712db2870e8695e8e30e84369b74eb3bbed1ff5f2"
+    },
+    {
+      "path": "outputs/reports/vvnb_topology_decision_20261211_v1.md",
+      "role": "topology warning decision",
+      "size_bytes": 4905,
+      "sha256": "dd5a2444f46a6db86516981a164c29ba78c3f531ec7b38b9bd1040544fbb3e99"
+    },
+    {
+      "path": "docs/reports/VVNB_HANDOFF_PACKAGE.md",
+      "role": "handoff package instructions and data dictionary",
+      "size_bytes": 9517,
+      "sha256": "4dcc06d38ee0da588e66ab1cc86802478d0f87ab7d887f17f9d49bbdd5466465"
+    },
+    {
+      "path": "docs/reports/VVNB_IMPLEMENTATION_AND_RESULTS.md",
+      "role": "implementation and results report",
+      "size_bytes": 10569,
+      "sha256": "eab5bbd2d8bc49c916d1bdac169d51777ad25a67c83dd3d6e4371fa726ce464e"
+    },
+    {
+      "path": "requirements-notebook.txt",
+      "role": "Python notebook environment requirements",
+      "size_bytes": 262,
+      "sha256": "f1231c8a24f6b9dc49becf0d85eb3476681a2ea922c2d31a9ec4f77541d1aae1"
+    }
+  ],
+  "verification": {
+    "raw_json_parse": "passed",
+    "roi_json_parse": "passed",
+    "physical_graph_qc": "PASS_WITH_WARNINGS",
+    "segment_graph_candidate_policy": "retained",
+    "feature_validation": "completed",
+    "notebook_execution": "completed_with_no_reported_error"
+  },
+  "limitations": [
+    "The external aircraft CSV is not included in this project manifest.",
+    "Operational Study ROI is provisional and class-based, not a legal boundary.",
+    "V5/V6/V7 remain AIP designations without matching OSM ref.",
+    "Candidate adjacency is not ground-truth connectivity.",
+    "No congestion labels, targets or trained models are included."
+  ]
+}

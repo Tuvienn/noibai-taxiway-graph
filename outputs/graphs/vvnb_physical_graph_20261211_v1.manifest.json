@@ -1,0 +1,63 @@
+{
+  "dataset_version": "vvnb_physical_graph_20261211_v1",
+  "created_at": "2026-12-11T15:01:30+07:00",
+  "input": {
+    "path": "data/processed/vvnb_spatial_normalized_20261211_v2.json",
+    "sha256": "3ce1c3bbe9964d807ef5f3c7667685996488297372a421f4873a87aede09ecc4",
+    "source_snapshot_id": "vvnb_osm_mvp_20261210"
+  },
+  "scope": {
+    "layer": "taxiway",
+    "operational_status": "active_candidate",
+    "disused_in_graph": false
+  },
+  "topology": {
+    "anchor": "OSM source_node_ids",
+    "graph_type": "undirected",
+    "tolerance_m": null,
+    "geometric_crossings_connected": false,
+    "anchor_count": 193,
+    "parallel_endpoint_pairs_allowed": true,
+    "duplicate_endpoint_pairs_not_adjacency": true
+  },
+  "counts": {
+    "active_input_ways": 131,
+    "nodes": 193,
+    "edges": 262,
+    "connected_components": 1,
+    "duplicate_endpoint_pairs": 4,
+    "duplicate_endpoint_edges": 8,
+    "unresolved_crossing_candidates": 0,
+    "connected_components_not_forced": true
+  },
+  "crs": {
+    "storage": "EPSG:4326",
+    "metric": "EPSG:32648"
+  },
+  "outputs": {
+    "vvnb_physical_graph_20261211_v1_nodes.geojson": {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1_nodes.geojson",
+      "sha256": "77272a62f8132f28e80d4e22d938e6269507373b76907e9880cdba444df3acf2"
+    },
+    "vvnb_physical_graph_20261211_v1_edges.geojson": {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1_edges.geojson",
+      "sha256": "ef48273a9459903081032d0abfe73a8dbfae459270daafa9142c3cc548631b7f"
+    },
+    "vvnb_physical_graph_20261211_v1.graphml": {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1.graphml",
+      "sha256": "b9c98d7375795e7ed320c4dc0fdbb08b3752982d8ca1e3bf26670bc56e16cd7f"
+    },
+    "vvnb_physical_graph_20261211_v1_unresolved_crossings.json": {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1_unresolved_crossings.json",
+      "sha256": "4704342fa1572aa65fe9e2001b3887ecb49263df092319127fc2a951b579d3a6"
+    },
+    "vvnb_physical_graph_20261211_v1_nodes.csv": {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1_nodes.csv",
+      "sha256": "1ff58993e8f8904ec01f5f3b1146695cadc3e25e70c7492e80d043ef5d63e194"
+    },
+    "vvnb_physical_graph_20261211_v1_edges.csv": {
+      "path": "outputs/graphs/vvnb_physical_graph_20261211_v1_edges.csv",
+      "sha256": "fff0ff8f21337004440896ab0b96ca200dc0adf16115b9b4ec82e0f7c39ece96"
+    }
+  }
+}

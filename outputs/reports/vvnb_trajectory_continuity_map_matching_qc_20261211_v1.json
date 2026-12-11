@@ -1,0 +1,122 @@
+{
+  "dataset_version": "vvnb_trajectory_continuity_map_matching_qc_20261211_v1",
+  "created_at": "2026-12-11T15:49:30+07:00",
+  "input": {
+    "matches_path": "/Users/vientu/NCKH/noibai_taxiway_graph/data/processed/vvnb_map_matching_30day_20261211_v1.csv",
+    "records": 2716618,
+    "invalid_timestamp_rows": 0,
+    "invalid_coordinate_rows": 0,
+    "timestamp_min": "2026-11-01T00:00:00+07:00",
+    "timestamp_max": "2026-11-30T23:57:09+07:00",
+    "distinct_days": 29,
+    "daily_counts": {
+      "2026-11-01": 99833,
+      "2026-11-02": 103367,
+      "2026-11-03": 106151,
+      "2026-11-04": 72754,
+      "2026-11-05": 103498,
+      "2026-11-06": 93050,
+      "2026-11-07": 97310,
+      "2026-11-08": 116647,
+      "2026-11-09": 74790,
+      "2026-11-10": 36457,
+      "2026-11-12": 72246,
+      "2026-11-13": 78298,
+      "2026-11-14": 101712,
+      "2026-11-15": 99855,
+      "2026-11-16": 99433,
+      "2026-11-17": 99073,
+      "2026-11-18": 93588,
+      "2026-11-19": 96496,
+      "2026-11-20": 121881,
+      "2026-11-21": 109560,
+      "2026-11-22": 122846,
+      "2026-11-23": 81217,
+      "2026-11-24": 95508,
+      "2026-11-25": 30060,
+      "2026-11-26": 72775,
+      "2026-11-27": 121021,
+      "2026-11-28": 110288,
+      "2026-11-29": 109008,
+      "2026-11-30": 97896
+    },
+    "ground_status_values": {
+      "True": 2716618
+    }
+  },
+  "primary_threshold_m": 50,
+  "sensitivity_thresholds_m": [
+    25,
+    75
+  ],
+  "thresholds": [
+    {
+      "threshold_m": 25,
+      "aircraft_count": 1511,
+      "matched_rows": 1822375,
+      "unmatched_rows": 894243,
+      "matched_rate": 0.670825,
+      "matched_duplicate_segment_rows": 0,
+      "consecutive_pairs": 2715107,
+      "matched_pairs": 1810980,
+      "same_segment_pairs": 1766187,
+      "segment_transitions": 44793,
+      "same_segment_rate": 0.975266,
+      "gaps_gt_60s": 16134,
+      "gaps_gt_300s": 8540,
+      "zero_time_pairs": 0,
+      "out_of_order_pairs": 0,
+      "max_displacement_m": 6382.491,
+      "max_implied_speed_mps": 501.168
+    },
+    {
+      "threshold_m": 50,
+      "aircraft_count": 1511,
+      "matched_rows": 2041238,
+      "unmatched_rows": 675380,
+      "matched_rate": 0.751389,
+      "matched_duplicate_segment_rows": 3,
+      "consecutive_pairs": 2715107,
+      "matched_pairs": 2030989,
+      "same_segment_pairs": 1982521,
+      "segment_transitions": 48468,
+      "same_segment_rate": 0.976136,
+      "gaps_gt_60s": 16134,
+      "gaps_gt_300s": 8540,
+      "zero_time_pairs": 0,
+      "out_of_order_pairs": 0,
+      "max_displacement_m": 6382.491,
+      "max_implied_speed_mps": 501.168
+    },
+    {
+      "threshold_m": 75,
+      "aircraft_count": 1511,
+      "matched_rows": 2195063,
+      "unmatched_rows": 521555,
+      "matched_rate": 0.808013,
+      "matched_duplicate_segment_rows": 3,
+      "consecutive_pairs": 2715107,
+      "matched_pairs": 2184571,
+      "same_segment_pairs": 2135186,
+      "segment_transitions": 49385,
+      "same_segment_rate": 0.977394,
+      "gaps_gt_60s": 16134,
+      "gaps_gt_300s": 8540,
+      "zero_time_pairs": 0,
+      "out_of_order_pairs": 0,
+      "max_displacement_m": 6382.491,
+      "max_implied_speed_mps": 501.168
+    }
+  ],
+  "global_checks": {
+    "timestamp_parse_complete": true,
+    "coordinate_parse_complete": true,
+    "consecutive_duplicate_rows": 0,
+    "aircraft_order_assumption": "file order is used per aircraft; out_of_order_pairs are reported, not sorted in place"
+  },
+  "interpretation": {
+    "status": "qc_completed",
+    "primary_threshold": "50m",
+    "note": "Continuity metrics are diagnostics; they do not create congestion labels and do not prove operational taxiway usage."
+  }
+}

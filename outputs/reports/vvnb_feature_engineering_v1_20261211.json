@@ -1,0 +1,76 @@
+{
+  "dataset_version": "vvnb_feature_engineering_v1_20261211",
+  "created_at": "2026-12-11T16:26:57+07:00",
+  "inputs": {
+    "trajectory_qc_csv": "/Users/vientu/NCKH/noibai_taxiway_graph/data/processed/vvnb_trajectory_qc_20261211_v1.csv",
+    "segment_time_5min_csv": "/Users/vientu/NCKH/noibai_taxiway_graph/data/processed/vvnb_segment_time_5min_20261211_v1.csv",
+    "segment_time_1min_csv": "/Users/vientu/NCKH/noibai_taxiway_graph/data/processed/vvnb_segment_time_1min_20261211_v1.csv",
+    "trajectory_rows": 2716618,
+    "derived_valid_by_bin_minutes": {
+      "5": 1965478,
+      "1": 1965478
+    }
+  },
+  "rules": {
+    "primary_map_matching_threshold_m": 50,
+    "primary_jump_threshold_mps": 30,
+    "primary_time_bin_minutes": 5,
+    "sensitivity_time_bin_minutes": 1,
+    "derived_speed_requires_same_segment": true,
+    "derived_speed_requires_gap_le_s": 60,
+    "derived_speed_requires_transition_valid_30mps": true,
+    "derived_stopped_threshold_mps": 0.514444,
+    "derived_slow_threshold_mps": 5.14444,
+    "source_speed_is_reference_only": true,
+    "interpolation": false,
+    "congestion_label_created": false
+  },
+  "features": {
+    "count_and_occupancy_proxy": [
+      "records_matched_50m",
+      "unique_aircraft_count",
+      "records_per_aircraft",
+      "trajectory_session_count",
+      "dwell_seconds",
+      "dwell_seconds_per_aircraft"
+    ],
+    "movement_and_transition": [
+      "transition_in_count",
+      "transition_out_count",
+      "transition_total_count",
+      "same_segment_continuous_records"
+    ],
+    "quality": [
+      "source_speed_observed_count",
+      "source_speed_missing_rate",
+      "gap_warning_records",
+      "gap_split_records"
+    ],
+    "derived_speed_sensitivity": [
+      "derived_speed_valid_count",
+      "derived_speed_coverage_rate",
+      "derived_speed_mean_mps",
+      "derived_stopped_count_le_1kt",
+      "derived_slow_moving_count_1_10kt",
+      "derived_moving_count_gt_10kt"
+    ]
+  },
+  "outputs": {
+    "five_minute_csv": "/Users/vientu/NCKH/noibai_taxiway_graph/data/processed/vvnb_features_5min_20261211_v1.csv",
+    "one_minute_csv": "/Users/vientu/NCKH/noibai_taxiway_graph/data/processed/vvnb_features_1min_20261211_v1.csv",
+    "report_json": "/Users/vientu/NCKH/noibai_taxiway_graph/outputs/reports/vvnb_feature_engineering_v1_20261211.json",
+    "report_markdown": "/Users/vientu/NCKH/noibai_taxiway_graph/outputs/reports/vvnb_feature_engineering_v1_20261211.md",
+    "table_rows_by_bin_minutes": {
+      "5": 47760,
+      "1": 91466
+    },
+    "table_records_by_bin_minutes": {
+      "5": 2041238,
+      "1": 2041238
+    }
+  },
+  "interpretation": {
+    "status": "feature_engineering_v1_created",
+    "note": "Feature mô tả, chưa phải nhãn ùn tắc và chưa dùng để huấn luyện mô hình."
+  }
+}

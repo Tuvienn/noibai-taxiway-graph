@@ -1,0 +1,60 @@
+{
+  "snapshot_id": "vvnb_osm_mvp_20261210",
+  "status": "raw_immutable",
+  "retrieved_at": "2026-12-10T21:04:53+07:00",
+  "source": {
+    "provider": "OpenStreetMap",
+    "query_service": "Overpass API mirror",
+    "endpoint": "https://ovp.dresel.systems/api-as/interpreter",
+    "license": "ODbL",
+    "attribution": "© OpenStreetMap contributors",
+    "source_url": "https://www.openstreetmap.org/copyright"
+  },
+  "roi": {
+    "osm_relation_id": 20136775,
+    "osm_area_id": 3620136775,
+    "icao": "VVNB",
+    "iata": "HAN",
+    "name": "Sân bay Quốc tế Nội Bài",
+    "bbox": {
+      "minlat": 21.2092357,
+      "minlon": 105.7764978,
+      "maxlat": 21.229406,
+      "maxlon": 105.8280179
+    },
+    "selection_rule": "Features selected by exact OSM aerodrome area; bbox is recorded for audit only."
+  },
+  "query": {
+    "language": "Overpass QL",
+    "text": "[out:json][timeout:90];area(3620136775)->.vvnb;(way[\"aeroway\"=\"taxiway\"](area.vvnb);way[\"aeroway\"=\"runway\"](area.vvnb);way[\"aeroway\"=\"apron\"](area.vvnb);node[\"aeroway\"=\"holding_position\"](area.vvnb);node[\"aeroway\"=\"parking_position\"](area.vvnb););out body geom;"
+  },
+  "source_timestamps": {
+    "osm_base": "2026-12-09T21:20:55Z",
+    "areas_base": "2026-12-05T21:22:02Z"
+  },
+  "contents": {
+    "elements_total": 216,
+    "taxiway_ways": 134,
+    "runway_ways": 2,
+    "apron_ways": 3,
+    "holding_position_nodes": 43,
+    "parking_position_nodes": 34
+  },
+  "validation": {
+    "way_without_geometry": 0,
+    "node_without_coordinates": 0,
+    "duplicate_element_ids": 0,
+    "raw_json_parse": "passed"
+  },
+  "file": {
+    "path": "data/raw/osm/vvnb_osm_mvp_20261210.json",
+    "size_bytes": 129273,
+    "sha256": "95b419f25f90fcd7ce4e6b1a3528da59f1b3f915bebe704a4a882014875e79b8"
+  },
+  "limitations": [
+    "OSM way count is not equivalent to the number of named taxiways.",
+    "Taxiway semantic status still requires comparison with official airport/AIP sources.",
+    "Disused and candidate features are preserved in raw and are not yet active graph edges.",
+    "No geometry normalization, graph construction or Map Matching has been performed."
+  ]
+}

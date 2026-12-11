@@ -1,0 +1,108 @@
+{
+  "dataset_version": "vvnb_physical_graph_20261211_v1",
+  "status": "PASS_WITH_WARNINGS",
+  "input_graph_manifest": {
+    "path": "outputs/graphs/vvnb_physical_graph_20261211_v1.manifest.json",
+    "sha256": "c66a343f4be0376aab21edca662c951daa40f2568aac8f98e7df600a54b6b3f1"
+  },
+  "counts": {
+    "nodes": 193,
+    "edges": 262,
+    "connected_components": 1,
+    "zero_degree_nodes": 0,
+    "short_edges_lt_10m": 6,
+    "high_degree_nodes_ge_5": 4,
+    "duplicate_endpoint_pairs": 4,
+    "duplicate_endpoint_edges": 8
+  },
+  "edge_length_m": {
+    "min": 3.104,
+    "max": 844.779,
+    "mean": 101.875
+  },
+  "node_degree_distribution": {
+    "1": 44,
+    "2": 21,
+    "3": 80,
+    "4": 44,
+    "5": 2,
+    "6": 2
+  },
+  "bbox_epsg4326": {
+    "min_lon": 105.7858809,
+    "min_lat": 21.211391,
+    "max_lon": 105.8217046,
+    "max_lat": 21.2274019
+  },
+  "checks": {
+    "manifest_node_count_matches_csv": true,
+    "manifest_edge_count_matches_csv": true,
+    "all_edge_endpoints_exist": true,
+    "no_self_loops": true,
+    "duplicate_endpoint_pairs_flagged": true,
+    "all_lengths_positive": true,
+    "all_edges_active": true,
+    "geojson_node_count_matches_csv": true,
+    "geojson_edge_count_matches_csv": true
+  },
+  "warnings": {
+    "zero_degree_node_ids": [],
+    "short_edge_ids": [
+      "vvnb_tw_37377806_p05",
+      "vvnb_tw_621721270_p01",
+      "vvnb_tw_621721754_p01",
+      "vvnb_tw_1371038666_p01",
+      "vvnb_tw_1468053106_p02",
+      "vvnb_tw_1468291518_p01"
+    ],
+    "high_degree_node_ids": [
+      "osm_node_436334257",
+      "osm_node_5873235950",
+      "osm_node_5873235926",
+      "osm_node_5873236145"
+    ],
+    "duplicate_endpoint_pairs": [
+      {
+        "node_u": "osm_node_436334255",
+        "node_v": "osm_node_5873235950",
+        "edge_ids": [
+          "vvnb_tw_585469903_p01",
+          "vvnb_tw_1312681928_p01"
+        ]
+      },
+      {
+        "node_u": "osm_node_436334257",
+        "node_v": "osm_node_5873235926",
+        "edge_ids": [
+          "vvnb_tw_585469903_p03",
+          "vvnb_tw_1312681928_p03"
+        ]
+      },
+      {
+        "node_u": "osm_node_436334276",
+        "node_v": "osm_node_5873236174",
+        "edge_ids": [
+          "vvnb_tw_621721273_p02",
+          "vvnb_tw_1468291538_p02"
+        ]
+      },
+      {
+        "node_u": "osm_node_5873235926",
+        "node_v": "osm_node_5873235950",
+        "edge_ids": [
+          "vvnb_tw_585469903_p02",
+          "vvnb_tw_1312681928_p02"
+        ]
+      }
+    ]
+  },
+  "map": {
+    "path": "outputs/maps/vvnb_physical_graph_20261211_v1_qc.png",
+    "sha256": "b06031b28d7ab7440c6468d5f8ea456ac611dcc647db861797e2fd3e9f9caaef"
+  },
+  "report": {
+    "json_path": "outputs/reports/vvnb_physical_graph_20261211_v1_qc.json",
+    "markdown_path": "outputs/reports/vvnb_physical_graph_20261211_v1_qc.md",
+    "markdown_sha256": "7c9b326eceec9927ea0c15c98ce34ff784d8e7bb402ff8bcff02c9d05deac4aa"
+  }
+}

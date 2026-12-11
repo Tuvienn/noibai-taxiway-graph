@@ -1,0 +1,18 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Runtime datasets and outputs; docs remain separate
+data/raw/*
+data/processed/*
+outputs/graphs/*
+outputs/maps/*
+outputs/reports/*

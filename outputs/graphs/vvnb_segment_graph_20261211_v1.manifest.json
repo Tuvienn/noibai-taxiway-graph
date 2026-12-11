@@ -1,0 +1,50 @@
+{
+  "dataset_version": "vvnb_segment_graph_20261211_v1",
+  "created_at": "2026-12-11T15:11:29+07:00",
+  "input": {
+    "physical_graph_manifest": "outputs/graphs/vvnb_physical_graph_20261211_v1.manifest.json",
+    "physical_graph_manifest_sha256": "c66a343f4be0376aab21edca662c951daa40f2568aac8f98e7df600a54b6b3f1"
+  },
+  "rules": {
+    "segment_node_source": "Physical Graph edge",
+    "adjacency_source": "shared Physical Graph node",
+    "graph_type": "undirected",
+    "duplicate_endpoint_relation": "candidate",
+    "geometric_crossings_connected": false
+  },
+  "counts": {
+    "segment_nodes": 262,
+    "adjacency_edges": 575,
+    "confirmed_adjacencies": 529,
+    "candidate_adjacencies": 46,
+    "intersection_nodes_with_adjacency": 149
+  },
+  "outputs": {
+    "vvnb_segment_graph_20261211_v1_nodes.csv": {
+      "path": "outputs/graphs/vvnb_segment_graph_20261211_v1_nodes.csv",
+      "sha256": "49282d32e8d9ff9edd7adf81a6c16658635ec30eec721beffae571d445d42609"
+    },
+    "vvnb_segment_graph_20261211_v1_edges.csv": {
+      "path": "outputs/graphs/vvnb_segment_graph_20261211_v1_edges.csv",
+      "sha256": "a9c9e106a6592e874d3982c3fa281066bd8c94535a0a884bd3064a1d858bc987"
+    },
+    "vvnb_segment_graph_20261211_v1.graphml": {
+      "path": "outputs/graphs/vvnb_segment_graph_20261211_v1.graphml",
+      "sha256": "9032d2d0d30d63b5bf92c48584821115a4b2a3c19f5c885398e573528a932094"
+    },
+    "vvnb_segment_graph_20261211_v1_nodes.geojson": {
+      "path": "outputs/graphs/vvnb_segment_graph_20261211_v1_nodes.geojson",
+      "sha256": "296b5a0d17bb4442b581e167bdf098c5b4b1c2db1e456e175c6aa6ef6137d34c"
+    },
+    "vvnb_segment_graph_20261211_v1_edges.geojson": {
+      "path": "outputs/graphs/vvnb_segment_graph_20261211_v1_edges.geojson",
+      "sha256": "741629993f72eff47bcd149764e7ef8a08c3a84196958d665417750ce5dcf5ea"
+    }
+  },
+  "geojson": {
+    "storage_crs": "EPSG:4326",
+    "node_geometry_semantics": "Each Segment Graph node is represented by its taxiway segment LineString.",
+    "edge_geometry_semantics": "Each adjacency edge is represented by a Point at the shared Physical Graph node.",
+    "candidate_relations_preserved": true
+  }
+}

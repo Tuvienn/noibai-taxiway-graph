@@ -1,0 +1,372 @@
+{
+  "dataset_version": "vvnb_feature_validation_20261211_v1",
+  "created_at": "2026-12-11T18:01:57+07:00",
+  "tables": {
+    "five_minute": {
+      "path": "/Users/vientu/NCKH/noibai_taxiway_graph/data/processed/vvnb_features_5min_20261211_v1.csv",
+      "rows": 47760,
+      "bin_minutes": 5,
+      "segments": 32,
+      "duplicate_keys": 0,
+      "time_min": "2026-11-01T00:00:00+07:00",
+      "time_max": "2026-11-30T23:55:00+07:00",
+      "source_speed_observed_records": 913,
+      "source_speed_missing_rate_weighted": 0.999553,
+      "derived_speed_class_counts": {
+        "derived_stopped": 1336191,
+        "derived_slow": 407560,
+        "derived_moving": 221727
+      },
+      "distributions": {
+        "records_matched_50m": {
+          "count": 47760,
+          "missing": 0,
+          "min": 1.0,
+          "p50": 19.0,
+          "p95": 183.0,
+          "max": 821.0,
+          "mean": 42.739489
+        },
+        "unique_aircraft_count": {
+          "count": 47760,
+          "missing": 0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 3.0,
+          "max": 5.0,
+          "mean": 1.380905
+        },
+        "trajectory_session_count": {
+          "count": 47760,
+          "missing": 0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 3.0,
+          "max": 5.0,
+          "mean": 1.380905
+        },
+        "records_per_aircraft": {
+          "count": 47760,
+          "missing": 0,
+          "min": 1.0,
+          "p50": 15.0,
+          "p95": 113.5,
+          "max": 300.0,
+          "mean": 30.132119
+        },
+        "dwell_seconds": {
+          "count": 47760,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 17.0,
+          "p95": 204.05,
+          "max": 820.0,
+          "mean": 44.721273
+        },
+        "dwell_seconds_per_aircraft": {
+          "count": 47760,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 14.0,
+          "p95": 124.0,
+          "max": 325.0,
+          "mean": 31.132831
+        },
+        "transition_total_count": {
+          "count": 47760,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 1.0,
+          "p95": 4.0,
+          "max": 34.0,
+          "mean": 1.525586
+        },
+        "gap_warning_records": {
+          "count": 47760,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 0.0,
+          "p95": 1.0,
+          "max": 5.0,
+          "mean": 0.099121
+        },
+        "gap_split_records": {
+          "count": 47760,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 0.0,
+          "p95": 1.0,
+          "max": 4.0,
+          "mean": 0.149686
+        },
+        "derived_speed_coverage_rate": {
+          "count": 47760,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 0.933333,
+          "p95": 1.0,
+          "max": 1.0,
+          "mean": 0.877578
+        },
+        "derived_speed_mean_mps": {
+          "count": 46602,
+          "missing": 1158,
+          "min": 0.0,
+          "p50": 1.753268,
+          "p95": 6.964495,
+          "max": 26.47,
+          "mean": 2.387425
+        }
+      },
+      "missing_by_field": {
+        "derived_speed_mean_mps": 1158
+      },
+      "outliers": {},
+      "top_segments_by_records": [
+        [
+          "vvnb_tw_1312681923_p01",
+          482496
+        ],
+        [
+          "vvnb_tw_1468053116_p01",
+          469734
+        ],
+        [
+          "vvnb_tw_37377804_p04",
+          234852
+        ],
+        [
+          "vvnb_tw_37377804_p02",
+          214988
+        ],
+        [
+          "vvnb_tw_37377804_p03",
+          128754
+        ],
+        [
+          "vvnb_tw_452788246_p11",
+          119662
+        ],
+        [
+          "vvnb_tw_621721258_p02",
+          77211
+        ],
+        [
+          "vvnb_tw_452788246_p14",
+          68195
+        ],
+        [
+          "vvnb_tw_1312681924_p01",
+          67136
+        ],
+        [
+          "vvnb_tw_1468053111_p01",
+          52473
+        ]
+      ]
+    },
+    "one_minute": {
+      "path": "/Users/vientu/NCKH/noibai_taxiway_graph/data/processed/vvnb_features_1min_20261211_v1.csv",
+      "rows": 91466,
+      "bin_minutes": 1,
+      "segments": 32,
+      "duplicate_keys": 0,
+      "time_min": "2026-11-01T00:00:00+07:00",
+      "time_max": "2026-11-30T23:57:00+07:00",
+      "source_speed_observed_records": 913,
+      "source_speed_missing_rate_weighted": 0.999553,
+      "derived_speed_class_counts": {
+        "derived_stopped": 1336191,
+        "derived_slow": 407560,
+        "derived_moving": 221727
+      },
+      "distributions": {
+        "records_matched_50m": {
+          "count": 91466,
+          "missing": 0,
+          "min": 1.0,
+          "p50": 15.0,
+          "p95": 60.0,
+          "max": 180.0,
+          "mean": 22.316905
+        },
+        "unique_aircraft_count": {
+          "count": 91466,
+          "missing": 0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 2.0,
+          "max": 3.0,
+          "mean": 1.061651
+        },
+        "trajectory_session_count": {
+          "count": 91466,
+          "missing": 0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 2.0,
+          "max": 3.0,
+          "mean": 1.061651
+        },
+        "records_per_aircraft": {
+          "count": 91466,
+          "missing": 0,
+          "min": 1.0,
+          "p50": 15.0,
+          "p95": 60.0,
+          "max": 60.0,
+          "mean": 20.791241
+        },
+        "dwell_seconds": {
+          "count": 91466,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 14.0,
+          "p95": 60.0,
+          "max": 180.0,
+          "mean": 23.351715
+        },
+        "dwell_seconds_per_aircraft": {
+          "count": 91466,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 14.0,
+          "p95": 60.0,
+          "max": 113.0,
+          "mean": 21.637594
+        },
+        "transition_total_count": {
+          "count": 91466,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 1.0,
+          "p95": 2.0,
+          "max": 28.0,
+          "mean": 0.796602
+        },
+        "gap_warning_records": {
+          "count": 91466,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 0.0,
+          "p95": 1.0,
+          "max": 2.0,
+          "mean": 0.051757
+        },
+        "gap_split_records": {
+          "count": 91466,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 0.0,
+          "p95": 1.0,
+          "max": 2.0,
+          "mean": 0.07816
+        },
+        "derived_speed_coverage_rate": {
+          "count": 91466,
+          "missing": 0,
+          "min": 0.0,
+          "p50": 0.941176,
+          "p95": 1.0,
+          "max": 1.0,
+          "mean": 0.890646
+        },
+        "derived_speed_mean_mps": {
+          "count": 88940,
+          "missing": 2526,
+          "min": 0.0,
+          "p50": 1.399333,
+          "p95": 7.046,
+          "max": 29.852,
+          "mean": 2.165481
+        }
+      },
+      "missing_by_field": {
+        "derived_speed_mean_mps": 2526
+      },
+      "outliers": {},
+      "top_segments_by_records": [
+        [
+          "vvnb_tw_1312681923_p01",
+          482496
+        ],
+        [
+          "vvnb_tw_1468053116_p01",
+          469734
+        ],
+        [
+          "vvnb_tw_37377804_p04",
+          234852
+        ],
+        [
+          "vvnb_tw_37377804_p02",
+          214988
+        ],
+        [
+          "vvnb_tw_37377804_p03",
+          128754
+        ],
+        [
+          "vvnb_tw_452788246_p11",
+          119662
+        ],
+        [
+          "vvnb_tw_621721258_p02",
+          77211
+        ],
+        [
+          "vvnb_tw_452788246_p14",
+          68195
+        ],
+        [
+          "vvnb_tw_1312681924_p01",
+          67136
+        ],
+        [
+          "vvnb_tw_1468053111_p01",
+          52473
+        ]
+      ]
+    }
+  },
+  "bin_comparison": {
+    "records_sum_equal": true,
+    "rows_5min": 47760,
+    "rows_1min": 91466,
+    "records_5min": 2041238,
+    "records_1min": 2041238,
+    "segments_5min": 32,
+    "segments_1min": 32,
+    "records_equal_between_bins": true
+  },
+  "jump_sensitivity": {
+    "candidate_by_threshold_mps": {
+      "20": 94862,
+      "30": 57797,
+      "40": 36089
+    },
+    "transition_valid_by_threshold_mps": {
+      "20": 1980405,
+      "30": 2001909,
+      "40": 2011324
+    }
+  },
+  "rules": {
+    "primary_feature_bin_minutes": 5,
+    "sensitivity_bin_minutes": 1,
+    "primary_jump_threshold_mps": 30,
+    "derived_speed_validity_requires_same_segment_and_gap_le_60s": true,
+    "outlier_speed_upper_bound_mps": 30,
+    "no_interpolation": true,
+    "no_label_created": true
+  },
+  "outputs": {
+    "report_json": "/Users/vientu/NCKH/noibai_taxiway_graph/outputs/reports/vvnb_feature_validation_20261211_v1.json",
+    "report_markdown": "/Users/vientu/NCKH/noibai_taxiway_graph/outputs/reports/vvnb_feature_validation_20261211_v1.md",
+    "plot": "/Users/vientu/NCKH/noibai_taxiway_graph/outputs/maps/vvnb_feature_validation_20261211_v1.png"
+  },
+  "interpretation": {
+    "status": "feature_validation_completed",
+    "note": "Kiểm định mô tả và QC; chưa loại bản ghi, chưa tạo label và chưa dùng cho training."
+  }
+}

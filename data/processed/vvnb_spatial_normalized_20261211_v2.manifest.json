@@ -1,0 +1,37 @@
+{
+  "dataset_version": "vvnb_spatial_normalized_20261211_v2",
+  "created_at": "2026-12-11T18:02:26+07:00",
+  "input_snapshot": {
+    "snapshot_id": "vvnb_osm_mvp_20261210",
+    "path": "data/raw/osm/vvnb_osm_mvp_20261210.json",
+    "sha256": "95b419f25f90fcd7ce4e6b1a3528da59f1b3f915bebe704a4a882014875e79b8"
+  },
+  "transformation": {
+    "storage_crs": "EPSG:4326",
+    "metric_crs": "EPSG:32648",
+    "library": "pyproj",
+    "always_xy": true
+  },
+  "contents": {
+    "elements": 216,
+    "ref_status_values": [
+      "missing",
+      "present"
+    ],
+    "operational_status_values": [
+      "active_candidate",
+      "disused_candidate"
+    ],
+    "source_node_ids_status_values": [
+      "present"
+    ],
+    "way_elements_with_source_node_ids": 139,
+    "topology_status": "unprocessed",
+    "graph_built": false
+  },
+  "output": {
+    "path": "data/processed/vvnb_spatial_normalized_20261211_v2.json",
+    "sha256": "3ce1c3bbe9964d807ef5f3c7667685996488297372a421f4873a87aede09ecc4",
+    "manifest_path": "data/processed/vvnb_spatial_normalized_20261211_v2.manifest.json"
+  }
+}

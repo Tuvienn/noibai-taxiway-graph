@@ -1,0 +1,88 @@
+{
+  "roi_spec_id": "vvnb_roi_spec_20261211_v1",
+  "created_at": "2026-12-11",
+  "airport": {
+    "icao": "VVNB",
+    "iata": "HAN",
+    "name": "Sân bay Quốc tế Nội Bài"
+  },
+  "decision": {
+    "policy": "dual_roi",
+    "status": "approved_for_study_scope_provisional_boundary",
+    "human_approved": true,
+    "notes": "Technical ROI and Operational Study ROI are intentionally separated. The operational study scope is not a legal or official airport boundary."
+  },
+  "technical_roi": {
+    "source": "OpenStreetMap aerodrome area selection",
+    "osm_relation_id": 20136775,
+    "osm_area_id": 3620136775,
+    "selection_rule": "Features selected by exact OSM aerodrome area; bbox is recorded for audit only.",
+    "bbox_wgs84": {
+      "min_lat": 21.2092357,
+      "min_lon": 105.7764978,
+      "max_lat": 21.229406,
+      "max_lon": 105.8280179
+    },
+    "purpose": [
+      "raw snapshot boundary",
+      "technical geometry processing",
+      "graph construction boundary"
+    ]
+  },
+  "operational_study_roi": {
+    "status": "provisional_class_based_scope",
+    "boundary_reference": "technical_roi",
+    "semantic_basis": [
+      "VVNB AD 2.8 in current eAIP",
+      "VVNB AD 2-VVNB-5-1 Ground Movement Chart",
+      "GMC/AIP-OSM cross-check report"
+    ],
+    "primary_network": {
+      "include": [
+        "aeroway=taxiway",
+        "operational_status=active_candidate"
+      ],
+      "classes": [
+        "named taxiways N/P/S/V",
+        "AIP-supported vệt lăn W where represented in OSM",
+        "unnamed active taxiway geometry retained as missing-ref candidates"
+      ],
+      "counts_at_decision": {
+        "active_taxiway_ways": 131,
+        "active_taxiway_refs": 33,
+        "unref_taxiway_ways": 57,
+        "aip_designation_without_osm_ref": [
+          "V5",
+          "V6",
+          "V7"
+        ]
+      }
+    },
+    "context_layers": [
+      "aeroway=runway",
+      "aeroway=apron",
+      "aeroway=holding_position",
+      "aeroway=parking_position"
+    ],
+    "excluded_from_primary_network": [
+      "operational_status=disused_candidate",
+      "landside roads and buildings not present in the approved raw query",
+      "any inferred movement direction or usage permission"
+    ],
+    "raw_preservation": "Disused and unmatched features remain in raw/provenance and are not silently deleted."
+  },
+  "crs": {
+    "storage": "EPSG:4326",
+    "metric": "EPSG:32648"
+  },
+  "inputs": {
+    "raw_snapshot": "data/raw/osm/vvnb_osm_mvp_20261210.json",
+    "normalized_dataset": "data/processed/vvnb_spatial_normalized_20261211_v2.json",
+    "gmc_aip_crosscheck": "outputs/reports/vvnb_gmc_aip_osm_crosscheck_20261211_v1.md"
+  },
+  "limitations": [
+    "GMC is used as an official semantic and visual reference; no official vector boundary was available for direct polygon comparison.",
+    "Operational Study ROI is a research scope, not a certified aerodrome operating boundary.",
+    "V5, V6 and V7 require a later geometry-level review against unreferenced OSM ways."
+  ]
+}
